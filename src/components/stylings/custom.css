@@ -1,0 +1,21 @@
+.fade-slide-enter {
+    opacity: 0;
+    transform: translateX(-20%);
+}
+
+.fade-slide-enter-active {
+    opacity: 1;
+    transform: translateX(0);
+    transition: opacity 1s ease-in, transform 1s ease-in;
+}
+
+.fade-slide-exit {
+    opacity: 1;
+    transform: translateX(0);
+}
+
+.fade-slide-exit-active {
+    opacity: 0;
+    transform: translateX(20%);
+    transition: opacity 1s ease-out, transform 1s ease-out;
+}
